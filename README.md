@@ -1,16 +1,6 @@
-# demo
+# Simple Weather App
 
 A new Flutter project.
 
-## Getting Started
+A straightforward and reliable Flutter app for Android, designed with clean code and easy setup. Simply follow the instructions to build the APK and install it on your device. This project serves as a solid foundation for anyone looking to start Flutter development or quickly deploy an Android app.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
